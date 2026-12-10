@@ -1,0 +1,13 @@
+/* Fairwhirl phone page (opened from the QR code in the admin). */
+html { background: #f6f1ea; }
+body { margin: 0; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1d2330; }
+.fwhl-phone { max-width: 460px; margin: 0 auto; padding: 36px 22px; }
+.fwhl-phone h1 { margin: 0 0 10px; font-size: 26px; line-height: 1.2; }
+.fwhl-phone p { margin: 0 0 18px; }
+.fwhl-phone-btn { display: block; padding: 18px; border-radius: 14px; background: #6647f0; color: #fff; font-weight: 700; font-size: 19px; text-align: center; cursor: pointer; }
+.fwhl-phone-btn[hidden] { display: none; }
+.fwhl-phone-btn input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.fwhl-phone-btn:focus-within { outline: 3px solid #1d2330; outline-offset: 2px; }
+.fwhl-phone-status { margin-top: 18px; font-weight: 700; }
+.fwhl-phone-status:empty { display: none; }
+.fwhl-phone-small { font-size: 14px; opacity: .75; }
